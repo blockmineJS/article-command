@@ -1,0 +1,27 @@
+{
+    "name": "article-command",
+    "version": "1.0.0",
+    "description": "фан команда. Назначает игроку случайную статью УК РФ раз в день.",
+    "main": "index.js",
+    "author": "merka",
+    "botpanel": {
+      "icon": "Gavel",
+      "categories": [
+        "Команды"
+      ],
+      "settings": {
+        "firstTimeMessage": {
+          "type": "string",
+          "label": "Сообщение при первом использовании за день",
+          "description": "Плейсхолдеры: {user}, {articleNumber}, {articleTitle}",
+          "default": "&fСегодня &e{user} &fприговаривается к статье: &b{articleNumber} &f- &d{articleTitle}"
+        },
+        "repeatMessage": {
+          "type": "string",
+          "label": "Сообщение при повторном использовании",
+          "description": "Плейсхолдеры: {user}, {articleNumber}, {articleTitle}",
+          "default": "&e{user}&f, ваша сегодняшняя статья: &b{articleNumber} &f- &d{articleTitle}"
+        }
+      }
+    }
+  }
